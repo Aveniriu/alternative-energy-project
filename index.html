@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Альтернативная энергетика | Проект Витера Ю.В.</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">ЭнергоМед <span>Проект</span></div>
+            <nav class="nav">
+                <a href="#about">Физика</a>
+                <a href="#technologies">Технологии</a>
+                <a href="#comparison">Сравнение</a>
+                <a href="#medical-case">Медицина</a>
+                <a href="#calculator">Расчёт</a>
+                <a href="#glossary">Словарь</a>
+                <a href="#contacts">Автор</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Альтернативная энергетика:<br>физика, инновации и медицина</h1>
+            <p>Индивидуальный учебный проект. Изучаем, как законы физики и современные технологии обеспечивают энергонезависимость критически важных медицинских объектов.</p>
+            <a href="#medical-case" class="btn">Смотреть практический кейс</a>
+        </div>
+    </section>
+
+    <section id="about" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Физические принципы</h2>
+            <p class="section-subtitle">В основе каждой технологии лежат фундаментальные законы физики</p>
+            
+            <div class="physics-grid">
+                <div class="physics-card">
+                    <div class="physics-icon">⚡</div>
+                    <h3>Закон сохранения энергии</h3>
+                    <p>Энергия не возникает из ничего и не исчезает, а только переходит из одной формы в другую.</p>
+                    <div class="formula">E<sub>входа</sub> = E<sub>полезная</sub> + E<sub>потерь</sub></div>
+                </div>
+                <div class="physics-card">
+                    <div class="physics-icon">☀️</div>
+                    <h3>Фотоэффект</h3>
+                    <p>Способность полупроводников генерировать электрический ток под воздействием света.</p>
+                    <div class="formula">E = h · ν</div>
+                </div>
+                <div class="physics-card">
+                    <div class="physics-icon">🌀</div>
+                    <h3>Электромагнитная индукция</h3>
+                    <p>Преобразование механической энергии вращения в электрическую в генераторе.</p>
+                    <div class="formula">ε = -dΦ/dt</div>
+                </div>
+            </div>
+
+            <div class="formulas-block">
+                <h3>Ключевые формулы расчёта</h3>
+                <div class="formula-grid">
+                    <div class="formula-item">
+                        <h4>Мощность ветрового потока</h4>
+                        <div class="formula-main">P = ½ · ρ · S · V³</div>
+                        <p>где ρ ≈ 1,2 кг/м³ — плотность воздуха, S — площадь ометания, V — скорость ветра</p>
+                        <p class="formula-note">При увеличении скорости ветра в 2 раза энергия возрастает в 8 раз!</p>
+                    </div>
+                    <div class="formula-item">
+                        <h4>Мощность малой ГЭС</h4>
+                        <div class="formula-main">N = 9,81 · Q · H · η</div>
+                        <p>где Q — расход воды (м³/с), H — напор (м), η — КПД станции</p>
+                    </div>
+                    <div class="formula-item">
+                        <h4>Годовая выработка ВЭУ</h4>
+                        <div class="formula-main">W<sub>год</sub> = P<sub>ном</sub> · 8760 · КИУМ</div>
+                        <p>где КИУМ ≈ 0,18 для средней полосы России</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="technologies" class="section">
+        <div class="container">
+            <h2 class="section-title">Современные технологии</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="accordion-icon">☀️</span>
+                        <span>Солнечная черепица — инновация будущего</span>
+                        <span class="accordion-arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <p><strong>Разработка:</strong> Под руководством академика Д.С. Стребкова (описана в книге А. Кирсанова «Дорога к солнцу»).</p>
+                            <ul>
+                                <li>✅ Одновременно генерирует электричество и нагревает воду</li>
+                                <li>✅ Срок службы до 50 лет (в 2 раза больше обычных панелей)</li>
+                                <li>✅ Интегрируется в кровлю, снижая визуальное воздействие</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="accordion-icon">💨</span>
+                        <span>Ветроэнергетика: от теории к практике</span>
+                        <span class="accordion-arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <p><strong>Закон Бетца:</strong> Предельный коэффициент использования энергии ветра (КИЭВ) = 0,593 (59,3%). На практике лучшие установки достигают 45%.</p>
+                            <p>Перспективное направление: высотная ветроэнергетика (800-1000 м) и безлопастные ВЭУ, безопасные для птиц.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="accordion-icon">💧</span>
+                        <span>Малая гидроэнергетика и СНЭ</span>
+                        <span class="accordion-arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <p>Малые ГЭС (до 30 МВт) имеют КПД 85-90% и ресурс не менее 40 лет. Они работают круглосуточно, в отличие от солнца и ветра.</p>
+                            <p><strong>Системы накопления энергии (СНЭ)</strong> сглаживают суточные графики нагрузки и обеспечивают бесперебойное питание, запасая излишки в периоды высокой генерации.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="comparison" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Сравнительный анализ технологий</h2>
+            <p class="section-subtitle">Данные из практической части проекта (Приложение 1)</p>
+            <div class="table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Вид энергетики</th>
+                            <th>Стоимость 1 кВт·ч</th>
+                            <th>КПД</th>
+                            <th>Главные минусы</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>☀️ Солнечная</strong></td>
+                            <td>4,5-5 руб.</td>
+                            <td>15-25%</td>
+                            <td>Ночью не работает, нужны дорогие АКБ</td>
+                        </tr>
+                        <tr>
+                            <td><strong>💨 Ветроэнергетика</strong></td>
+                            <td>2-4 руб.</td>
+                            <td>35–45%<br><small>(не более 59,3% по закону Бетца)</small></td>
+                            <td>Шум, опасность для птиц, непостоянство</td>
+                        </tr>
+                        <tr>
+                            <td><strong>💧 Гидроэнергетика</strong></td>
+                            <td>1-2 руб.</td>
+                            <td>85-90%</td>
+                            <td>Нужна река/перепад высот, сезонность</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="conclusion-box">
+                <h3>💡 Вывод:</h3>
+                <p>Для стабильности энергоснабжения необходима <strong>гибридизация источников</strong> и использование накопителей. Когда нет солнца — может дуть ветер, а когда нет ни того, ни другого — в работу вступают накопители.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Схема гибридной системы энергиснабжения</h2>
+            <p class="section-subtitle">Как работают вместе солнце, ветер и накопители</p>
+            
+            <div class="scheme-container">
+                <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" class="system-scheme">
+                    <defs>
+                        <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                            <polygon points="0 0, 10 3, 0 6" fill="#64748B"/>
+                        </marker>
+                    </defs>
+                    
+                    <g>
+                        <circle cx="120" cy="80" r="35" fill="#FDB813" opacity="0.9">
+                            <animate attributeName="r" values="35;38;35" dur="3s" repeatCount="indefinite"/>
+                        </circle>
+                        <text x="120" y="140" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1e293b">Солнечные панели</text>
+                        <text x="120" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#64748b">или черепица</text>
+                    </g>
+                    
+                    <g>
+                        <path d="M 680 60 Q 700 80 680 100 Q 660 80 680 60" fill="#60A5FA" opacity="0.7">
+                            <animate attributeName="d" values="M 680 60 Q 700 80 680 100 Q 660 80 680 60; M 680 70 Q 700 90 680 110 Q 660 90 680 70; M 680 60 Q 700 80 680 100 Q 660 80 680 60" dur="2s" repeatCount="indefinite"/>
+                        </path>
+                        <text x="680" y="140" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#1e293b">Ветрогенератор</text>
+                        <text x="680" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#64748b">(вертикальный)</text>
+                    </g>
+                    
+                    <g>
+                        <rect x="320" y="180" width="160" height="70" rx="8" fill="#10B981" stroke="#059669" stroke-width="2"/>
+                        <text x="400" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Контроллер</text>
+                        <text x="400" y="230" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#ecfdf5">Управление потоками</text>
+                    </g>
+                    
+                    <g>
+                        <rect x="330" y="300" width="140" height="90" rx="6" fill="#3B82F6" stroke="#2563EB" stroke-width="2"/>
+                        <rect x="345" y="315" width="30" height="60" rx="3" fill="#93C5FD" opacity="0.8">
+                            <animate attributeName="height" values="60;30;60" dur="4s" repeatCount="indefinite"/>
+                            <animate attributeName="y" values="315;345;315" dur="4s" repeatCount="indefinite"/>
+                        </rect>
+                        <text x="400" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#ffffff">АКБ 200 А·ч</text>
+                    </g>
+                    
+                    <g>
+                        <rect x="540" y="315" width="120" height="60" rx="6" fill="#8B5CF6" stroke="#7C3AED" stroke-width="2"/>
+                        <text x="600" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Инвертор</text>
+                        <text x="600" y="360" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#ede9fe">220В ~</text>
+                    </g>
+                    
+                    <g>
+                        <rect x="280" y="420" width="240" height="60" rx="8" fill="#EF4444" stroke="#DC2626" stroke-width="2"/>
+                        <text x="400" y="445" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#ffffff">🏥 Медоборудование</text>
+                        <text x="400" y="465" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#fee2e2">Холодильник для вакцин (~1,2 кВт·ч/сут)</text>
+                    </g>
+                    
+                    <g stroke="#64748B" stroke-width="2" fill="none" marker-end="url(#arrowhead)">
+                        <path d="M 140 110 Q 230 130 310 190" stroke="#FDB813" stroke-width="3"/>
+                        <path d="M 660 110 Q 570 130 490 190" stroke="#60A5FA" stroke-width="3"/>
+                        <line x1="400" y1="250" x2="400" y2="300" stroke="#10B981" stroke-width="3"/>
+                        <line x1="470" y1="345" x2="540" y2="345" stroke="#3B82F6" stroke-width="2"/>
+                        <path d="M 560 375 Q 520 400 480 420" stroke="#8B5CF6" stroke-width="2"/>
+                        <path d="M 330 345 Q 290 300 320 250" stroke="#64748B" stroke-width="2" stroke-dasharray="5,5"/>
+                    </g>
+                </svg>
+            </div>
+            
+            <div class="scheme-description">
+                <h3>Как это работает:</h3>
+                <ol>
+                    <li><strong>Солнечные панели</strong> и <strong>ветрогенератор</strong> вырабатывают постоянный ток.</li>
+                    <li><strong>Контроллер заряда</strong> распределяет энергию: заряжает АКБ или питает нагрузку.</li>
+                    <li><strong>Аккумулятор</strong> накапливает излишки энергии для использования ночью или в безветрие.</li>
+                    <li><strong>Инвертор</strong> преобразует постоянный ток 12/24В в переменный 220В.</li>
+                    <li><strong>Медицинское оборудование</strong> получает стабильное питание 24/7.</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section id="medical-case" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Энергонезависимость в медицине</h2>
+            <div class="case-study">
+                <div class="case-text">
+                    <h3>🏥 Мобильный пункт вакцинации</h3>
+                    <p>В удалённых районах доставка дизельного топлива затруднена, а отключение света угрожает сохранности вакцин.</p>
+                    
+                    <div class="specs-box">
+                        <h4>Потребление:</h4>
+                        <ul>
+                            <li>Холодильник для вакцин: <strong>50 Вт</strong></li>
+                            <li>Суточное потребление: <strong>1,2 кВт·ч</strong></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="solution-box">
+                        <h4>✅ Решение:</h4>
+                        <ul class="check-list">
+                            <li>2 солнечные панели по 300 Вт (или эквивалент черепицы)</li>
+                            <li>Малый ветрогенератор 1 кВт для ночной поддержки</li>
+                            <li>Литий-ионный аккумулятор 200 А·ч (запас на 1-2 дня)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="benefits-box">
+                        <h4>🎯 Преимущества перед дизелем:</h4>
+                        <ul>
+                            <li>✅ Отсутствие выхлопных газов (стерильность!)</li>
+                            <li>✅ Бесшумность и нет необходимости подвозить топливо</li>
+                            <li>✅ Экономия ~78 850 руб/год</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="case-visual">
+                    <div class="stats-card">
+                        <div class="stat-number">1,2 кВт·ч</div>
+                        <div class="stat-label">Потребление в сутки</div>
+                    </div>
+                    <div class="stats-card">
+                        <div class="stat-number">4,3 кВт·ч</div>
+                        <div class="stat-label">Выработка системы</div>
+                    </div>
+                    <div class="stats-card highlight">
+                        <div class="stat-number">78 850 ₽</div>
+                        <div class="stat-label">Экономия в год</div>
+                    </div>
+                    <div class="stats-card">
+                        <div class="stat-number">~2 года</div>
+                        <div class="stat-label">Срок окупаемости</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Интеграция с информационными технологиями</h2>
+            <p class="section-subtitle">Как программирование улучшает альтернативную энергетику</p>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon">🤖</div>
+                    <h3>Умное управление</h3>
+                    <p>Автоматическое переключение нагрузки и оптимизация потребления в реальном времени.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📊</div>
+                    <h3>Веб-мониторинг</h3>
+                    <p>Удалённый контроль состояния энергосистемы в нескольких филиалах больницы через веб-интерфейс.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Приоритизация</h3>
+                    <p>Автоматическое отключение второстепенных приборов при низком заряде. Медицинское оборудование — в абсолютном приоритете!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="section bg-primary">
+        <div class="container">
+            <h2 class="section-title text-white">Калькулятор эффективности ВЭУ</h2>
+            <p class="text-white text-center">Расчёт на основе данных для средней полосы России (КИУМ ≈ 0,18, стоимость дизеля ~50 руб/кВт·ч)</p>
+            
+            <div class="calculator-box">
+                <div class="calc-input">
+                    <label for="power">Номинальная мощность ветрогенератора (кВт):</label>
+                    <input type="number" id="power" value="1" min="0.5" step="0.5">
+                </div>
+                
+                <div class="calc-params">
+                    <div class="param-item">
+                        <span class="param-label">Среднегодовая скорость ветра:</span>
+                        <span class="param-value">4 м/с</span>
+                    </div>
+                    <div class="param-item">
+                        <span class="param-label">Коэффициент КИУМ:</span>
+                        <span class="param-value">0,18</span>
+                    </div>
+                    <div class="param-item">
+                        <span class="param-label">Стоимость дизеля:</span>
+                        <span class="param-value">50 руб/кВт·ч</span>
+                    </div>
+                </div>
+                
+                <div class="calc-result">
+                    <div class="result-item">
+                        <span>Годовая выработка:</span>
+                        <strong id="yearly-output">1577 кВт·ч</strong>
+                    </div>
+                    <div class="result-item">
+                        <span>Среднесуточная выработка:</span>
+                        <strong id="daily-output">4.3 кВт·ч</strong>
+                    </div>
+                    <div class="result-item highlight">
+                        <span>Экономия на дизеле в год:</span>
+                        <strong id="savings">78 850 руб.</strong>
+                    </div>
+                    <div class="result-item">
+                        <span>Срок окупаемости (при цене оборудования 150 000 руб):</span>
+                        <strong id="payback">~1.9 года</strong>
+                    </div>
+                </div>
+                
+                <div class="calc-formula">
+                    <p><strong>Формула расчёта:</strong> W<sub>год</sub> = P<sub>ном</sub> · 8760 ч · КИУМ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="glossary" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Глоссарий</h2>
+            <p class="section-subtitle">Основные термины проекта</p>
+            <div class="glossary-grid">
+                <div class="glossary-item">
+                    <h4>ВИЭ</h4>
+                    <p>Возобновляемые источники энергии — источники, которые постоянно существуют или периодически возникают в окружающей среде (солнце, ветер, вода).</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>ВЭУ</h4>
+                    <p>Ветроэнергетическая установка — устройство для преобразования кинетической энергии воздушных масс в электрическую энергию.</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>КИЭВ</h4>
+                    <p>Коэффициент использования энергии ветра. Предельное значение: 0,593 (закон Бетца).</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>СНЭ</h4>
+                    <p>Система накопления энергии — установка, способная извлекать электроэнергию из сети, хранить её и возвращать обратно (аккумуляторы).</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>Солнечная черепица</h4>
+                    <p>Кровельное покрытие, генерирующее электричество и тепло. Инновационная разработка со сроком службы до 50 лет.</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>Гипотеза проекта</h4>
+                    <p>Комбинирование различных источников возобновляемой энергии с современными системами накопления позволяет создать надежную автономную систему для медицинских объектов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Список использованных источников</h2>
+            <div class="sources-list">
+                <ol>
+                    <li>Зубова Н.В., Митрофанов С.В. Возобновляемые источники энергии: энергия воды и ветра: учебное пособие. – Новосибирск: Изд-во НГТУ, 2021.</li>
+                    <li>Соколовский Ю.Б. и др. Актуальная ветроэнергетика. Генерация и накопление энергии: монография / под ред. В.М. Зырянова. – Новосибирск: Изд-во НГТУ, 2021.</li>
+                    <li>Кирсанов А.И. Дорога к солнцу. Альтернативная энергетика. – ООО «КнигИздат», 2024.</li>
+                    <li>Федеральный закон от 21.11.2011 N 323-ФЗ "Об основах охраны здоровья граждан в Российской Федерации".</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacts" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h4>Автор проекта</h4>
+                    <p>Витер Юрий Вячеславович</p>
+                    <p>Обучающийся группы № 5090325</p>
+                </div>
+                <div>
+                    <h4>Методический руководитель</h4>
+                    <p>Пивоварова Ольга Михайловна</p>
+                    <p>Преподаватель</p>
+                </div>
+                <div>
+                    <h4>Образовательная организация</h4>
+                    <p>ОГБПОУ «Рязанский медицинский колледж»</p>
+                    <p>390035, г. Рязань, ул. Баженова, д.36, кор.1</p>
+                    <p>📞 +7 (4912) 75-23-41</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025-2026 Информационный проект по физике. Все расчёты основаны на реальных данных.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
